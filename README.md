@@ -89,15 +89,6 @@ The main deliverable now puts the most useful fields first:
 
 This makes the main dataset easier to open and use without hunting through metadata columns.
 
-### Simplified handoff file
-
-Use `orthopedic_practices_deliverable1_simple.xlsx` if someone only needs:
-
-- who to call first
-- what phone number to use
-- why the row is prioritized
-- which Step 2 columns to fill in next
-
 ### Deduped top-5000 working set
 
 If you want a tighter calling batch with duplicate practice locations removed, use:
@@ -112,28 +103,7 @@ This set:
   `Organization Name + Practice Address Line 1 + Practice City + Practice State`
 - keeps the highest-ranked record in each duplicate group
 - limits the working set to the top **5,000** ranked practices
-
-### Final 500 submission set
-
-For final submission, use:
-
-- `orthopedic_practices_final500_submission.xlsx`
-- `orthopedic_practices_final500_submission.csv`
-
-Also available:
-
-- `orthopedic_practices_final500_submission_simple.xlsx`
-- `orthopedic_practices_final500_submission_simple.csv`
-- `FINAL500_SUBMISSION_NOTE.md`
-
-This package:
-
-- has exactly **500 rows**
-- covers **all 50 US states**
-- keeps required fields in every row (name, phone, city/state)
-- remains deduped at practice-location level
-- keeps ranking + Step 2/3 columns for next-step work
-
+- 
 ### Enum Columns (dropdown-validated in Excel)
 
 | Column | Allowed Values |
