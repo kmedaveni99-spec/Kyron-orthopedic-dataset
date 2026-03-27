@@ -51,21 +51,6 @@ Kyron_dataset/
 
 ---
 
-## Deliverables
-
-| # | Deliverable | Status | File |
-|---|-------------|--------|------|
-| 1 | Orthopedic practices dataset (≥1,000 rows) | ✅ Complete (18,108 practices) | `data/output/orthopedic_practices_deliverable1.csv` |
-| 1A | Simplified handoff version for next-step calling | ✅ Complete | `data/output/orthopedic_practices_deliverable1_simple.xlsx` |
-| 1B | Deduped practice-location export | ✅ Complete | `data/output/orthopedic_practices_deliverable1_deduped.xlsx` |
-| 1C | Top-5000 deduped calling file | ✅ Complete | `data/output/orthopedic_practices_deliverable1_simple_top5000.xlsx` |
-| 1D | Final 500 submission package (all 50 states) | ✅ Complete | `data/output/orthopedic_practices_final500_submission.xlsx` |
-| 2 | Scheduling call classifications (Cat A–D) | 🔲 Columns ready — fill during calls | Same file, columns 34–42 |
-| 3 | AI failure modes for AI-enabled practices | 🔲 Columns ready — fill after calling | Same file, columns 43–49 |
-| 4 | YouTube walkthrough video (~10 min) | 🔲 Record after completing Steps 1–3 | External link |
-
----
-
 ## Dataset Summary
 
 - **18,108** orthopedic surgery practices (organizations, not solo physicians)
