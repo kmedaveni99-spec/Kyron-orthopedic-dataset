@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Raw source data is large and reproducible from source
+/data/raw/
+
+# Logs
+/logs/*.txt
+
+# Generated outputs (keep only final submission package in git)
+/data/output/*
+!/data/output/final/
+!/data/output/final/**
+
